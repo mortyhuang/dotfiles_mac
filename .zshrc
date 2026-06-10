@@ -39,5 +39,3 @@ export PATH="/opt/homebrew/opt/php@7.3/sbin:$PATH"
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
-
-. "$HOME/.local/bin/env"
