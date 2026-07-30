@@ -4,7 +4,6 @@ plugins=(git zsh-syntax-highlighting zsh-autosuggestions)
 
 source $ZSH/oh-my-zsh.sh
 eval "$(fnm env --use-on-cd)"
-eval $(thefuck --alias)
 
 # User configuration
 
@@ -13,6 +12,8 @@ alias zshconfig="nvim ~/.zshrc"
 alias ohmyzsh="mate ~/.oh-my-zsh"
 alias pn="pnpm"
 alias vi="nvim"
+alias py="python3"
+alias python="python3"
 
 alias fgw='git branch --all | grep -v HEAD | sed "s/.* //" | sed "s#remotes/origin/##" | sort -u | fzf --prompt="选择分支 > " | xargs git checkout'
 
@@ -39,3 +40,15 @@ export PATH="/opt/homebrew/opt/php@7.3/sbin:$PATH"
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
+
+# opencode
+export PATH=/Users/morty/.opencode/bin:$PATH
+
+# Added by Antigravity
+export PATH="/Users/morty/.antigravity/antigravity/bin:$PATH"
+
+# Added by Antigravity CLI installer
+export PATH="/Users/morty/.local/bin:$PATH"
+
+# Added by Antigravity IDE
+export PATH="/Users/morty/.antigravity-ide/antigravity-ide/bin:$PATH"
