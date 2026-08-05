@@ -19,3 +19,4 @@ patch:
       ascii_mode: true
       vim_mode: false
   "style/color_scheme": dark_temple
+  "style/color_scheme_dark": dark_temple
