@@ -17,7 +17,6 @@ alias python="python3"
 
 alias fgw='git branch --all | grep -v HEAD | sed "s/.* //" | sed "s#remotes/origin/##" | sort -u | fzf --prompt="选择分支 > " | xargs git checkout'
 
-
 # Android
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-11.jdk/Contents/Home
 export ANDROID_HOME=/Users/leepooool/Library/Android/sdk
@@ -45,7 +44,6 @@ export PATH="/Users/morty/.local/bin:$PATH"
 export PATH="/Users/morty/.antigravity-ide/antigravity-ide/bin:$PATH"
 
 # pnpm
-export PATH="$PNPM_HOME:$PATH"
 export PNPM_HOME="/Users/morty/Library/pnpm"
 case ":$PATH:" in
   *":$PNPM_HOME/bin:"*) ;;
