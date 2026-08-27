@@ -3,7 +3,7 @@ ZSH_THEME="spaceship"
 plugins=(git zsh-syntax-highlighting zsh-autosuggestions)
 
 source $ZSH/oh-my-zsh.sh
-eval "$(fnm env --use-on-cd)"
+eval "$(fnm env --use-on-cd --shell zsh)"
 
 # User configuration
 
@@ -17,9 +17,6 @@ alias python="python3"
 
 alias fgw='git branch --all | grep -v HEAD | sed "s/.* //" | sed "s#remotes/origin/##" | sort -u | fzf --prompt="选择分支 > " | xargs git checkout'
 
-# pnpm
-export PNPM_HOME="/Users/morty/Library/pnpm"
-export PATH="$PNPM_HOME:$PATH"
 
 # Android
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-11.jdk/Contents/Home
@@ -34,15 +31,9 @@ export PATH="/Users/morty/go/bin:$PATH"
 export PATH="/opt/homebrew/opt/php@7.3/bin:$PATH"
 export PATH="/opt/homebrew/opt/php@7.3/sbin:$PATH"
 
-# bun completions
-[ -s "/Users/morty/.bun/_bun" ] && source "/Users/morty/.bun/_bun"
-
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
-
-# opencode
-export PATH=/Users/morty/.opencode/bin:$PATH
 
 # Added by Antigravity
 export PATH="/Users/morty/.antigravity/antigravity/bin:$PATH"
@@ -52,3 +43,12 @@ export PATH="/Users/morty/.local/bin:$PATH"
 
 # Added by Antigravity IDE
 export PATH="/Users/morty/.antigravity-ide/antigravity-ide/bin:$PATH"
+
+# pnpm
+export PATH="$PNPM_HOME:$PATH"
+export PNPM_HOME="/Users/morty/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end

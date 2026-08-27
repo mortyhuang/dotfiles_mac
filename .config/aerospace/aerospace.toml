@@ -235,6 +235,10 @@ if.app-id = 'net.kovidgoyal.kitty'
 run = ['move-node-to-workspace T']
 
 [[on-window-detected]]
+if.app-id = 'com.microsoft.VSCode'
+run = ['move-node-to-workspace 2']
+
+[[on-window-detected]]
 if.app-id = 'com.Snipaste'
 run = ['layout floating']
 
